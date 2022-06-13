@@ -88,7 +88,7 @@ getsockname, fcntl
 <br>
 
 - `You server must have default error pages if none are provided.`
-- 제공된 오류 페이지가 없다면 기본 에러 페이지를 제공해야 한다. (어디서 제공되는지는 모르겠지만 그냥 기본 페이지 제공하면 될 듯)
+- 제공된 오류 페이지가 없다면 기본 에러 페이지를 제공해야 한다. (설정파일에서 제공되지 않으면 그냥 기본 페이지 제공하면 될 듯)
 <br>
 
 - `You can’t use fork for something else than CGI (like PHP, or Python, and so forth).`
